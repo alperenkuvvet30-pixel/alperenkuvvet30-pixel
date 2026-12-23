@@ -12,10 +12,6 @@ A Turkish quiz show for Instagram and Facebook. The code turns a question file i
 An English-language YouTube channel about football's alternate histories, with code-animated Shorts and a local panel for scheduled uploads.
 `Python` `Flask` `SQLite` `YouTube Data API` `ElevenLabs`
 
-### AdaParsel and İstanbul Baronu (private repository)
-- **AdaParsel:** a map-based web game about trading land parcels, with a PWA front end, an API with caching and quota protection, atomic bidding and an automated test suite.
-- **İstanbul Baronu:** the turn-based redesign. A single-player strategy game where you compete with a computer rival for Istanbul's 39 districts.
-
 `React` `TypeScript` `MapLibre` `Cloudflare Workers` `Hono` `Supabase` `PostGIS` `Vitest`
 
 ## Skills
